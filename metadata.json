@@ -1,0 +1,8 @@
+{
+  "name": "Nebula Canvas AI",
+  "description": "A creative studio featuring a drawing canvas with AI-powered transformation, image editing, video generation, and analysis tools.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
